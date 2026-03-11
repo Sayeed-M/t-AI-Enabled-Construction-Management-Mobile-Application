@@ -1,0 +1,21 @@
+{
+  "appTitle": "ಕನ್ಸ್‌ಸ್ಟ್ರಕ್ಟರ್ ಮ್ಯಾನ್",
+  "loginTitle": "ನಿಮ್ಮ ಖಾತೆಗೆ ಲಾಗ್ ಇನ್ ಮಾಡಿ",
+  "welcomeMessage": "ಮರಳಿ ಸ್ವಾಗತ!",
+  "roleEngineer": "ಎಂಜಿನಿಯರ್",
+  "roleWorker": "ಕೆಲಸಗಾರ",
+  "roleAdmin": "ಆಡಳಿತಗಾರ",
+  "roleClient": "ಗ್ರಾಹಕ",
+  "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+  "projects": "ಯೋಜನೆಗಳು",
+  "tasks": "ಕಾರ್ಯಗಳು",
+  "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+  "logout": "ಲಾಗ್ ಔಟ್",
+  "save": "ಉಳಿಸಿ",
+  "cancel": "ರದ್ದುಮಾಡಿ",
+  "delete": "ಅಳಿಸಿ",
+  "edit": "ಸಂಪಾದಿಸಿ",
+  "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+  "error": "ದೋಷ",
+  "success": "ಯಶಸ್ಸು"
+}

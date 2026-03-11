@@ -1,0 +1,48 @@
+# BuilderPop Construction Management System
+# Project Info & Setup Guide
+
+## 1. Credentials (Demo Mode)
+
+### Admin Role
+- **Email:** admin@builderpop.com
+- **Password:** password
+
+### Engineer Role
+- **Email:** engineer@builderpop.com
+- **Password:** password
+
+*(Note: Worker and Client roles can be created via the Admin Dashboard's "Manage Users" section or by modifying the dummy data in AuthRepository)*
+
+## 2. Setup Instructions
+
+1.  **Dependencies:**
+    Run the following command to install all required packages:
+    ```bash
+    flutter pub get
+    ```
+
+2.  **Code Generation (Hive Adapters):**
+    This project uses Hive for local storage. You must run the build runner to generate the necessary type adapters:
+    ```bash
+    flutter pub run build_runner build --delete-conflicting-outputs
+    ```
+
+3.  **Running the App:**
+    Connect a device or emulator and run:
+    ```bash
+    flutter run
+    ```
+
+## 3. Key features
+
+- **Role-Based Dashboards:** Distinct views for Admins, Engineers, Workers, and Clients.
+- **Offline-First:** Uses Hive for local data persistence.
+- **Attendance Scanning:** QR code scanning implementation using `mobile_scanner`.
+- **Project & Task Management:** Create, edit, and track construction projects and tasks.
+- **Reports:** Create daily site reports with photo attachments and location data.
+- **Demo Mode:** Some features like "Issues" and specific report uploads are in demo mode for showcase purposes.
+
+## 4. Troubleshooting
+
+- **Android Build Errors:** If you encounter Gradle errors, ensure you are using Java 17 (required for the configured Gradle version).
+- **Missing Adapters:** If the app crashes on startup with Hive errors, ensure you have run the `build_runner` command mentioned above.

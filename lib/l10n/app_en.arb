@@ -1,0 +1,21 @@
+{
+  "appTitle": "Constructor Man",
+  "loginTitle": "Login to your account",
+  "welcomeMessage": "Welcome back!",
+  "roleEngineer": "Engineer",
+  "roleWorker": "Worker",
+  "roleAdmin": "Admin",
+  "roleClient": "Client",
+  "dashboard": "Dashboard",
+  "projects": "Projects",
+  "tasks": "Tasks",
+  "settings": "Settings",
+  "logout": "Logout",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success"
+}
